@@ -1,0 +1,11 @@
+CREATE TABLE IF NOT EXISTS enquiries (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  service TEXT NOT NULL,
+  name TEXT NOT NULL,
+  email TEXT NOT NULL,
+  brand TEXT,
+  brief TEXT NOT NULL,
+  budget TEXT,
+  timeline TEXT,
+  created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
